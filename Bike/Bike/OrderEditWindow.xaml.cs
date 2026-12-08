@@ -11,7 +11,7 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Shapes;
-
+using System.IO;
 namespace Bike
 {
     public partial class OrderEditWindow : Window
@@ -23,7 +23,7 @@ namespace Bike
             InitializeComponent();
             _order = order;
 
-            string iconPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images", "icon.ico");
+            string iconPath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images", "icon.ico");
             if (File.Exists(iconPath))
                 this.Icon = new BitmapImage(new Uri(iconPath));
 

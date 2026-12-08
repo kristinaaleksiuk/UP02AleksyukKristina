@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.IO;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows;
@@ -31,9 +32,9 @@ namespace Bike
 
         private void LoadBranding()
         {
-            string imagesDir = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images");
-            string logoPath = Path.Combine(imagesDir, "icon.png");
-            string iconPath = Path.Combine(imagesDir, "icon.ico");
+            string imagesDir = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images");
+            string logoPath = System.IO.Path.Combine(imagesDir, "icon.png");
+            string iconPath = System.IO.Path.Combine(imagesDir, "icon.ico");
 
             if (File.Exists(logoPath))
                 LogoImage.Source = new BitmapImage(new Uri(logoPath));
@@ -181,7 +182,7 @@ namespace Bike
             {
                 try
                 {
-                    string path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images", oldImg);
+                    string path = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images", oldImg);
                     if (File.Exists(path)) File.Delete(path);
                 }
                 catch { }
