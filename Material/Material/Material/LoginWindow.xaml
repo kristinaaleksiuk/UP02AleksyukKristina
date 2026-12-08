@@ -3,7 +3,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:StroyMaterials"
+        xmlns:local="clr-namespace:Material"
         mc:Ignorable="d"
         Style="{StaticResource BaseWindowStyle}"
         Title="ООО «СтройМатериалы» - Авторизация" Height="550" Width="900"
