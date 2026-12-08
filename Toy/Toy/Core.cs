@@ -8,5 +8,6 @@ namespace Toy
 {
     internal class Core
     {
-    }
+        public static ToyEntities Context { get; set; }
+    } 
 }

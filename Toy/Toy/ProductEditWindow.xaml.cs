@@ -1,5 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Drawing;
+using System.Drawing.Imaging;
 using System.IO;
 using System.Linq;
 using System.Text;
@@ -26,7 +28,7 @@ namespace Toy
             InitializeComponent();
             _product = product;
 
-            string iconPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image", "icon.ico");
+            string iconPath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image", "icon.ico");
             if (File.Exists(iconPath))
                 this.Icon = new BitmapImage(new Uri(iconPath));
 
@@ -54,7 +56,7 @@ namespace Toy
             else
             {
                 Title = "Добавление товара";
-                SetImagePreview(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image", "picture.png"));
+                SetImagePreview(System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image", "picture.png"));
             }
         }
 
@@ -81,12 +83,12 @@ namespace Toy
 
         private string SaveResizedImage(string sourcePath, string oldFileName)
         {
-            string ImageDir = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image");
+            string ImageDir = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image");
             Directory.CreateDirectory(ImageDir);
             string newFileName = Guid.NewGuid().ToString("N") + ".jpg";
-            string destPath = Path.Combine(ImageDir, newFileName);
+            string destPath = System.IO.Path.Combine(ImageDir, newFileName);
 
-            using (var srcImage = Image.FromFile(sourcePath))
+            using (var srcImage = System.Drawing.Image.FromFile(sourcePath))
             using (var resized = new Bitmap(300, 200))
             using (var graphics = Graphics.FromImage(resized))
             {
@@ -96,7 +98,7 @@ namespace Toy
 
             if (!string.IsNullOrEmpty(oldFileName))
             {
-                string oldPath = Path.Combine(ImageDir, oldFileName);
+                string oldPath = System.IO.Path.Combine(ImageDir, oldFileName);
                 if (File.Exists(oldPath)) File.Delete(oldPath);
             }
 

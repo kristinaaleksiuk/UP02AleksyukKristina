@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -32,9 +33,9 @@ namespace Toy
 
         private void LoadBranding()
         {
-            string ImageDir = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image");
-            string logoPath = Path.Combine(ImageDir, "icon.png");
-            string iconPath = Path.Combine(ImageDir, "icon.ico");
+            string ImageDir = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image");
+            string logoPath = System.IO.Path.Combine(ImageDir, "icon.png");
+            string iconPath = System.IO.Path.Combine(ImageDir, "icon.ico");
 
             if (File.Exists(logoPath))
                 LogoImage.Source = new BitmapImage(new Uri(logoPath));
@@ -182,7 +183,7 @@ namespace Toy
 
             if (!string.IsNullOrEmpty(oldImg))
             {
-                string path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image", oldImg);
+                string path = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image", oldImg);
                 if (File.Exists(path)) File.Delete(path);
             }
         }

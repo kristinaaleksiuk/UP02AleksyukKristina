@@ -1,17 +1,8 @@
 ﻿using System;
-using System.Collections.Generic;
+using System.IO;
 using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Data;
-using System.Windows.Documents;
-using System.Windows.Input;
-using System.Windows.Media;
 using System.Windows.Media.Imaging;
-using System.Windows.Shapes;
-
 namespace Toy
 {
     public partial class OrderEditWindow : Window
@@ -23,7 +14,7 @@ namespace Toy
             InitializeComponent();
             _order = order;
 
-            string iconPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image", "icon.ico");
+            string iconPath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image", "icon.ico");
             if (File.Exists(iconPath))
                 this.Icon = new BitmapImage(new Uri(iconPath));
 
