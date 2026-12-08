@@ -8,6 +8,6 @@ namespace Material
 {
     internal class Core
     {
-       
+       public static MaterialEntities Context = new MaterialEntities();
     }
 }

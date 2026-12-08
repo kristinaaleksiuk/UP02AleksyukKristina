@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="82062ff500214ce9a9fb872309181937" Name="Diagram1">
+        <EntityTypeShape EntityType="MaterialModel.Categories" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MaterialModel.Manufacturers" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="MaterialModel.OrderItems" Width="1.5" PointX="5.25" PointY="3.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MaterialModel.Orders" Width="1.5" PointX="3" PointY="11.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MaterialModel.OrderStatuses" Width="1.5" PointX="0.75" PointY="9.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MaterialModel.PickupPoints" Width="1.5" PointX="0.75" PointY="11.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MaterialModel.Products" Width="1.5" PointX="3" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="MaterialModel.Roles" Width="1.5" PointX="1.5" PointY="17.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="MaterialModel.Suppliers" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MaterialModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="7" IsExpanded="true" />
+        <EntityTypeShape EntityType="MaterialModel.Users" Width="1.5" PointX="0.75" PointY="14" IsExpanded="true" />
+        <AssociationConnector Association="MaterialModel.FK__Products__Catego__5629CD9C" ManuallyRouted="false" />
+        <AssociationConnector Association="MaterialModel.FK__Products__Manufa__571DF1D5" ManuallyRouted="false" />
+        <AssociationConnector Association="MaterialModel.FK__OrderItem__Order__5165187F" ManuallyRouted="false" />
+        <AssociationConnector Association="MaterialModel.FK__OrderItem__Produ__52593CB8" ManuallyRouted="false" />
+        <AssociationConnector Association="MaterialModel.FK__Orders__PickupPo__534D60F1" ManuallyRouted="false" />
+        <AssociationConnector Association="MaterialModel.FK__Orders__StatusID__5441852A" ManuallyRouted="false" />
+        <AssociationConnector Association="MaterialModel.FK__Orders__UserID__5535A963" ManuallyRouted="false" />
+        <AssociationConnector Association="MaterialModel.FK__Products__Suppli__5812160E" ManuallyRouted="false" />
+        <AssociationConnector Association="MaterialModel.FK__Users__RoleID__59063A47" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
