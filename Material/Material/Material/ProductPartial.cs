@@ -19,7 +19,7 @@ namespace Material
         {
             get
             {
-                string baseDir = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images");
+                string baseDir = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image");
                 string path = Path.Combine(baseDir, "picture.png");
 
                 if (!string.IsNullOrWhiteSpace(ImagePath))

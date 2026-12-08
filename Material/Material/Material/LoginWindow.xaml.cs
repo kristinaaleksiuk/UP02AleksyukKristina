@@ -17,9 +17,9 @@ namespace Material
 
         private void LoadBranding()
         {
-            string imagesDir = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images");
-            string logoPath = Path.Combine(imagesDir, "logo.png");
-            string iconPath = Path.Combine(imagesDir, "icon.ico");
+            string ImageDir = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image");
+            string logoPath = Path.Combine(ImageDir, "logo.png");
+            string iconPath = Path.Combine(ImageDir, "icon.ico");
 
             if (File.Exists(logoPath))
                 LogoImage.Source = new BitmapImage(new Uri(logoPath));

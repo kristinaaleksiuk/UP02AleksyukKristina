@@ -28,7 +28,7 @@ namespace Material
             InitializeComponent();
             _product = product;
 
-            string iconPath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images", "icon.ico");
+            string iconPath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image", "icon.ico");
             if (File.Exists(iconPath))
                 this.Icon = new BitmapImage(new Uri(iconPath));
 
@@ -56,7 +56,7 @@ namespace Material
             else
             {
                 Title = "Добавление товара";
-                SetImagePreview(System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images", "picture.png"));
+                SetImagePreview(System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image", "picture.png"));
             }
         }
 
@@ -84,10 +84,10 @@ namespace Material
 
         private string SaveResizedImage(string sourcePath, string oldFileName)
         {
-            string imagesDir = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images");
-            Directory.CreateDirectory(imagesDir);
+            string ImageDir = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image");
+            Directory.CreateDirectory(ImageDir);
             string newFileName = Guid.NewGuid().ToString("N") + ".jpg";
-            string destPath = System.IO.Path.Combine(imagesDir, newFileName);
+            string destPath = System.IO.Path.Combine(ImageDir, newFileName);
 
             using (var srcImage = System.Drawing.Image.FromFile(sourcePath))
             using (var resized = new Bitmap(300, 200))
@@ -101,7 +101,7 @@ namespace Material
             {
                 try
                 {
-                    string oldPath = System.IO.Path.Combine(imagesDir, oldFileName);
+                    string oldPath = System.IO.Path.Combine(ImageDir, oldFileName);
                     if (File.Exists(oldPath)) File.Delete(oldPath);
                 }
                 catch { }

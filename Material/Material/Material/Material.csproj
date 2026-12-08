@@ -157,6 +157,10 @@
       <Generator>EntityModelCodeGenerator</Generator>
       <LastGenOutput>Model1.Designer.cs</LastGenOutput>
     </EntityDeploy>
+    <None Include="File\ER-диаграмма.docx" />
+    <None Include="File\Usecase.drawio.pdf" />
+    <None Include="File\Блок-схема.drawio.pdf" />
+    <None Include="File\Тестовые сценарии.docx" />
     <None Include="Model1.edmx.diagram">
       <DependentUpon>Model1.edmx</DependentUpon>
     </None>
@@ -193,6 +197,21 @@
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>
+    <Content Include="BD\Material.sql" />
+    <Resource Include="Image\2G3280.jpg" />
+    <Resource Include="Image\3L7RCZ.jpg" />
+    <Resource Include="Image\3XBOTN.jpeg" />
+    <Resource Include="Image\BPV4MM.jpg" />
+    <Resource Include="Image\F895RB.jpg" />
+    <Resource Include="Image\icon.ico" />
+    <Resource Include="Image\icon.jpg" />
+    <Resource Include="Image\icon.png" />
+    <Resource Include="Image\JVL42J.jpg" />
+    <Resource Include="Image\MIO8YV.jpg" />
+    <Resource Include="Image\picture.png" />
+    <Resource Include="Image\PMEZMH.jpg" />
+    <Resource Include="Image\S72AM3.jpg" />
+    <Resource Include="Image\UER2QD.jpg" />
     <Content Include="Model1.Context.tt">
       <Generator>TextTemplatingFileGenerator</Generator>
       <LastGenOutput>Model1.Context.cs</LastGenOutput>

@@ -24,7 +24,7 @@ namespace Material
             InitializeComponent();
             _currentUser = user;
 
-            string iconPath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images", "icon.ico");
+            string iconPath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image", "icon.ico");
             if (File.Exists(iconPath))
                 this.Icon = new BitmapImage(new Uri(iconPath));
 
