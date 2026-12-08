@@ -3,11 +3,20 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-
 namespace Toy
 {
-    internal class Core
+    public static class Core
     {
-        public static ToyEntities Context { get; set; }
-    } 
+        private static ToyEntities _context;
+
+        public static ToyEntities Context
+        {
+            get
+            {
+                if (_context == null)
+                    _context = new ToyEntities();
+                return _context;
+            }
+        }
+    }
 }
