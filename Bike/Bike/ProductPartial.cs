@@ -9,13 +9,13 @@ namespace Bike
     public partial class Products
     {
         /// <summary>
-        /// Загружает фото товара в память из папки Images (или заглушку picture.png) без блокировки файла на диске.
+        /// Загружает фото товара в память из папки Image (или заглушку picture.png) без блокировки файла на диске.
         /// </summary>
         public ImageSource FullImagePath
         {
             get
             {
-                string baseDir = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images");
+                string baseDir = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image");
                 string path = Path.Combine(baseDir, "picture.png");
 
                 if (!string.IsNullOrWhiteSpace(ImagePath))

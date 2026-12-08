@@ -19,7 +19,7 @@ namespace Bike
             InitializeComponent();
             _product = product;
 
-            string iconPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images", "icon.ico");
+            string iconPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image", "icon.ico");
             if (File.Exists(iconPath))
                 this.Icon = new BitmapImage(new Uri(iconPath));
 
@@ -47,7 +47,7 @@ namespace Bike
             else
             {
                 Title = "Добавление товара";
-                SetImagePreview(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images", "picture.png"));
+                SetImagePreview(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image", "picture.png"));
             }
         }
 
@@ -74,10 +74,10 @@ namespace Bike
 
         private string SaveResizedImage(string sourcePath, string oldFileName)
         {
-            string imagesDir = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images");
-            Directory.CreateDirectory(imagesDir);
+            string imageDir = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image");
+            Directory.CreateDirectory(imageDir);
             string newFileName = Guid.NewGuid().ToString("N") + ".jpg";
-            string destPath = Path.Combine(imagesDir, newFileName);
+            string destPath = Path.Combine(imageDir, newFileName);
 
             using (var srcImage = Image.FromFile(sourcePath))
             using (var resized = new Bitmap(300, 200))
@@ -89,7 +89,7 @@ namespace Bike
 
             if (!string.IsNullOrEmpty(oldFileName))
             {
-                string oldPath = Path.Combine(imagesDir, oldFileName);
+                string oldPath = Path.Combine(imageDir, oldFileName);
                 if (File.Exists(oldPath)) File.Delete(oldPath);
             }
 

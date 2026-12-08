@@ -32,9 +32,9 @@ namespace Bike
 
         private void LoadBranding()
         {
-            string imagesDir = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images");
-            string logoPath = System.IO.Path.Combine(imagesDir, "icon.png");
-            string iconPath = System.IO.Path.Combine(imagesDir, "icon.ico");
+            string imageDir = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image");
+            string logoPath = System.IO.Path.Combine(imageDir, "icon.png");
+            string iconPath = System.IO.Path.Combine(imageDir, "icon.ico");
 
             if (File.Exists(logoPath))
                 LogoImage.Source = new BitmapImage(new Uri(logoPath));
@@ -182,7 +182,7 @@ namespace Bike
             {
                 try
                 {
-                    string path = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Images", oldImg);
+                    string path = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Image", oldImg);
                     if (File.Exists(path)) File.Delete(path);
                 }
                 catch { }
